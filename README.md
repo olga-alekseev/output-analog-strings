@@ -75,3 +75,4 @@ The complete installed library takes about 14 GB, and the installer allows selec
 Output Analog Strings is a product of Output, and Kontakt is a product of Native Instruments. Product names and trademarks are the property of their respective owners. Feature availability can differ between plug-in formats and host applications, so check the release notes for your format before upgrading.
 
 <!-- m:c8734eaad0 -->
+
